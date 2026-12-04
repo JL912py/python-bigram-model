@@ -2,7 +2,7 @@
 This is a bigram word prediction model I made in python, using only builtin libraries.
 ## Important Info
 This program will create a csv file for training data when run if one is not already in the directory.
-When you run it, it will ask for training data. This is in the form of lowercase words/sentences without punctuation that are seperated by a space i.e "the quick brown fox jumps over the lazy dog". I'll soon add an option to skip this, but for now its there, so make sure to add training data each time.
+When you run it, it will ask for training data. This is in the form of lowercase words/sentences without punctuation that are separated by a space i.e "the quick brown fox jumps over the lazy dog". I'll soon add an option to skip this, but for now its there, so make sure to add training data each time.
 Also, it currently has lots of debug text printed by default, but you can hash out those lines to avoid that.
 It also outputs one word at a time, but again I'll fix that soon🙂
 ## Features
