@@ -49,7 +49,7 @@ else:
         reader = csv.reader(file)
         data = []
         for row in reader:
-            if row:  # Skips blank lines to prevent error
+            if len(row)==3:  # Skips blank lines to prevent error
                 tempEntry = [[row[0], row[1]], int(row[2])]
                 data.append(tempEntry)
         file.close()
