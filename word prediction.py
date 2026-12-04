@@ -49,8 +49,9 @@ else:
         reader = csv.reader(file)
         data = []
         for row in reader:
-            tempEntry = [[row[0],row[1]],int(row[2])]
-            data.append(tempEntry)
+            if row:  # Skips blank lines to prevent error
+                tempEntry = [[row[0], row[1]], int(row[2])]
+                data.append(tempEntry)
         file.close()
         #now needs prompt word and generate from there:
         numWords = int(input("Enter num of words to generate: "))
